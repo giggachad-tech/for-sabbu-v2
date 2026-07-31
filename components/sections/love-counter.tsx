@@ -55,8 +55,8 @@ export function LoveCounter() {
         </div>
 
         <p className="mt-8 text-center font-serifAlt text-lg italic text-ink-soft">
-          and it's still not enough time with you.
-        </p>
+  and it&apos;s still not enough time with you.
+</p>
       </div>
     </section>
   );
